@@ -79,6 +79,9 @@ target/
 # Jupyter Notebook
 .ipynb_checkpoints
 
+# Downloaded source documents are generated data, not source code.
+data/government_docs/
+
 # IPython
 profile_default/
 ipython_config.py
@@ -221,3 +224,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.DS_Store

@@ -1,0 +1,47 @@
+{
+  "skills": {
+    "plan": {
+      "commit": "e490b636ed848993dd6db94b4b4a12b06d1934a8",
+      "computedHash": "aa7d4f4369597c1a166638ccf269048298fc9a1b9a8194f1d74f2bc2bf4fb734",
+      "skillPath": "skills/plan/SKILL.md",
+      "source": "owainlewis/blueprint",
+      "sourceType": "github"
+    },
+    "pr": {
+      "commit": "e490b636ed848993dd6db94b4b4a12b06d1934a8",
+      "computedHash": "3a7f4072c00043eb200a2dee5eafb327b23cae05c2974024f2c8a179d9169f14",
+      "skillPath": "skills/pr/SKILL.md",
+      "source": "owainlewis/blueprint",
+      "sourceType": "github"
+    },
+    "review": {
+      "commit": "e490b636ed848993dd6db94b4b4a12b06d1934a8",
+      "computedHash": "c801b5162f0e405913447557518bc102eb71809148c2a8cd44cdef8f29030071",
+      "skillPath": "skills/review/SKILL.md",
+      "source": "owainlewis/blueprint",
+      "sourceType": "github"
+    },
+    "spec": {
+      "commit": "e490b636ed848993dd6db94b4b4a12b06d1934a8",
+      "computedHash": "2c0e2f9047a722df97267c829e0a31e54f38905de8947182ff0d97081144c1df",
+      "skillPath": "skills/spec/SKILL.md",
+      "source": "owainlewis/blueprint",
+      "sourceType": "github"
+    },
+    "task-to-pr": {
+      "commit": "e490b636ed848993dd6db94b4b4a12b06d1934a8",
+      "computedHash": "435b6d3753abe9b6477424f9077320f610cdb88db876234ef374b08ece52c38e",
+      "skillPath": "skills/task-to-pr/SKILL.md",
+      "source": "owainlewis/blueprint",
+      "sourceType": "github"
+    },
+    "test": {
+      "commit": "e490b636ed848993dd6db94b4b4a12b06d1934a8",
+      "computedHash": "bcf94a68e76a535c6ac16c49ba71f1fd445615f9e9e4de9132e1d90808c31f9d",
+      "skillPath": "skills/test/SKILL.md",
+      "source": "owainlewis/blueprint",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
