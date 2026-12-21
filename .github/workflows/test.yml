@@ -16,6 +16,9 @@ jobs:
       OMP_NUM_THREADS: '1'
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
       - uses: astral-sh/setup-uv@v6
       - run: uv sync --locked
       - run: uv run --locked python -m unittest -v test_topic_experiments
